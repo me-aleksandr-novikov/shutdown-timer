@@ -1,0 +1,14 @@
+# Local development and test artifacts
+Test-Ui.ps1
+Test-TaskAction.ps1
+Test-TaskPerm.ps1
+build-*.ps1
+make-icon.ps1
+ui-test-*.png
+ui-test-result.txt
+task-test-result.txt
+task-perm-test.txt
+README.txt
+icon.ico
+icon-preview.png
+*.log
