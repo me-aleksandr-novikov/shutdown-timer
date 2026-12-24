@@ -112,3 +112,7 @@ powershell -ExecutionPolicy Bypass -File .\ShutdownTimer.ps1 -SelfTest
 Unregister-ScheduledTask -TaskName 'DSH ShutdownTimer Soft' -Confirm:$false -ErrorAction SilentlyContinue
 Unregister-ScheduledTask -TaskName 'DSH ShutdownTimer Force' -Confirm:$false -ErrorAction SilentlyContinue
 ```
+
+## Лицензия
+
+MIT. См. [LICENSE](LICENSE).
